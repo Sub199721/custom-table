@@ -1,0 +1,79 @@
+
+.table-container{
+    width: 80%;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 20px 10px rgba(0,0,0,0.1);
+}
+h2{
+    background: #536C98;
+    color: white;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+h3{
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    font-size: 26px;
+    border-top: 1px solid #ddd;
+}
+.sub-header{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color:#6E7AA1;
+    font-weight: bolder;
+    font-size: 20px;
+    padding: 12px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+thead th{
+    background: #506D98;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-size: 20px;
+}
+thead th:nth-last-child(1){
+    text-align: right;
+}
+tbody td{
+    font-size: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+
+}
+tbody td:nth-last-child(1){
+    text-align: right;
+}
+.product-tittle{
+    background: #E1E8F2;
+    font-weight: bolder;
+    padding: 8px; 
+    font-size: 20px;  
+}
+.footer-total{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    background: #f0f4f9;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.green{
+    color: green;
+    font-weight: bold;
+}
+.red{
+    color: red;
+    font-weight: bold;
+}
+
